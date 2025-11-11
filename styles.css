@@ -1,63 +1,59 @@
 
 h1 {
-	color: #000000;
+	color: #38495b;
 }
-
-body{
-	background-color: #FCE4D8;
- }
-
- p{
- 	color: #000000;
- }
-
- .greenParagraph{
- 	color: #000000;
- }
-
- table, td{
-    border-style: dotted ;
-}
-table{
-    border-width: 4px;
-    border-color: #FF5CE9;
-    margin-left: auto;
-    margin-right: auto;
-}
-td{
-    border-width: 2px;
-    border-color: #000000;
-}
-body{
-    background-image: url("glaceado de frutilla.jpg");
-    background-size: 60% 300%;
-    ba
-}
-img{
-    border-radius: 25px;
-}
-img:hover{
-    opacity: 0.75;
+body {
+	background-color: #ffcbcb
 }
 
 ul{
     list-style-type: none;
-    background-color: #F768AB;
+    background-color:#fff4bc;
     overflow: hidden;
 }
 li a{
-    float: left;
-    display: block;
-    width: 60px;
-    background-color: #F768AB;
-    text-align: center;
-    padding: 15px;
-    text-decoration: none;
-    color: #54022B;
+	float: left;
+	display: block;
+	width: 70px;
+	background-color: #fff4bc;
+	text-align: center;
+	padding: 15px 15px;
+	text-decoration: none;
+	border: 1px solid #000000;
 }
 li a:hover{
-    background-color: #FC95C6;
+	background-color:#fffae0;
 }
-.active{
-    border-bottom: 2px solid #000;
+active{
+	border-bottom: 2px solid :#38495b;
 }
+ #fff4bc
+
+ .container {
+ 	position: relative;
+ 	max-width: 100PX;
+ 	overflow: hidden;
+ 	color: #000000;
+ }
+
+ .container img{
+ 	width: 10%;
+ 	display: block;
+ 	height: auto;
+ }
+
+ .overlay {
+ 	position: absolute;
+ 	top: 0;
+ 	left: 0;
+ 	width: 10%;
+ 	height: 10%;
+ 	background-color: #ffa2a2;
+
+ 	display: flex;
+ 	flex-direction: column;
+ 	justify-content: center;
+ 	align-items: center;
+ 	text-align: center;
+ 	padding: 20px;
+ }
